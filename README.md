@@ -1,4 +1,4 @@
-# PROGRAMACIÓN II  | Trabajo Práctico 2: Introducción a Java 
+# PROGRAMACIÓN II  | Trabajo Práctico 3: Introducción a Java 
 
 ## Alumno: Martín Eluney Gómez Piñeiro 
 
@@ -7,3 +7,4 @@
 ## Profesor: Ariel Enferrel 
 
 ## Profesor Ayudante: Renzo Sosa 
+
